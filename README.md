@@ -23,7 +23,9 @@
 </table>
 
 A firmware for BR23(AC695N) pinyin learning tablet.
+
 为BR23拼音学习机制作的固件。
+
 硬件平台：杰理 AC6956C (BR23) + ST7305 400x300 单色反射屏 + ST3269 电容触屏
 
 # 核心功能一览
@@ -58,7 +60,9 @@ A firmware for BR23(AC695N) pinyin learning tablet.
 # SAFEMODE 安全模式
 
 本固件内置安全模式，开机时长按音量-/+均可手动进入，在重启4次以后也会自动进入。
+
 此时按音量-会进入刷机模式，按音量+进入U盘模式，按电源键关机。
+
 如果烧录失败无法进入安全模式，请用jieli烧录器进行救砖。
 
 # 致谢与引用
