@@ -49,12 +49,12 @@ RLCD_AC695N / ST7305 & ST3269 社区参考资料：参考了 ST7305 4.2 英寸�
 
 2. 开源字库声明（内置 UI 点阵及 /FONT/ 目录）
 本固件内置的 UI 点阵子集与随仓库发布的 /FONT/*.fnt 点阵字库均由以下开源字体转换生成，遵循各自原开源字体协议免费分发：
-Fusion Pixel Font（缝合像素字体 12px） — 遵循 SIL Open Font License 1.1
-Ark Pixel Font（方舟像素字体 12px） — 遵循 SIL Open Font License 1.1
-GNU Unifont — 遵循 SIL Open Font License 1.1 / GPLv2+ with Font Exception
-Noto Sans CJK SC（思源黑体） — 遵循 SIL Open Font License 1.1
-Noto Serif CJK SC（思源宋体） — 遵循 SIL Open Font License 1.1
-LXGW WenKai Screen（霞鹜文楷屏幕阅读版） — 遵循 SIL Open Font License 1.1
+ - Fusion Pixel Font（缝合像素字体 12px） — 遵循 SIL Open Font License 1.1
+ - Ark Pixel Font（方舟像素字体 12px） — 遵循 SIL Open Font License 1.1
+ - GNU Unifont — 遵循 SIL Open Font License 1.1 / GPLv2+ with Font Exception
+ - Noto Sans CJK SC（思源黑体） — 遵循 SIL Open Font License 1.1
+ - Noto Serif CJK SC（思源宋体） — 遵循 SIL Open Font License 1.1
+ - LXGW WenKai Screen（霞鹜文楷屏幕阅读版） — 遵循 SIL Open Font License 1.1
 
 # 免费分享与使用声明
 
