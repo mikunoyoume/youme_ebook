@@ -1,2 +1,2 @@
 # youme_ebook
-A firmware for BR23(AC695N) pinyin study aid.
+A firmware for BR23(AC695N) pinyin learning tablet.
