@@ -1,4 +1,26 @@
 # youme_ebook
+<table>
+  <tr>
+    <td align="center" width="50%">
+      <img src="https://github.com/user-attachments/assets/a0495e2a-88e2-4018-bdf8-c0bd06e3cbe8" alt="主界面" width="100%" /><br />
+      <b>主界面</b>
+    </td>
+    <td align="center" width="50%">
+      <img src="https://github.com/user-attachments/assets/c44b2cf1-d5c8-470e-8bff-ff225e385600" alt="电子书" width="100%" /><br />
+      <b>电子书</b>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="50%">
+      <img src="https://github.com/user-attachments/assets/b7c79324-8879-41bb-9d8a-4bd070e61aef" alt="本地音乐" width="100%" /><br />
+      <b>本地音乐</b>
+    </td>
+    <td align="center" width="50%">
+      <img src="https://github.com/user-attachments/assets/e6990949-f735-493d-869e-b1382b0f1c99" alt="音箱" width="100%" /><br />
+      <b>音箱</b>
+    </td>
+  </tr>
+</table>
 
 A firmware for BR23(AC695N) pinyin learning tablet.
 为BR23拼音学习机制作的固件。
