@@ -19,14 +19,16 @@ A firmware for BR23(AC695N) pinyin learning tablet.
 
 1. 格式化tf卡为fat32
 2. 点击上方的Code ——> Download Zip，解压并把它们放到tf卡里面，此时你tf卡目录应如下所示：
+```markdown
   (tf卡根目录)
   ├─ APP
   ├─ BOOK
   ├─ FONT
   ├─ MUSIC
-  └─ PIC
+  └─ PIC 
+```
 3. 用USB数据线连接电脑，确保电脑中显示USB存储设备或者USB Composite Device，如果没有显示可以去设备管理器中寻找。
-4. 下载最新版固件，打开 一键刷机.bat，按屏幕提示进行刷机。
+4. 下载[最新版固件](https://github.com/mikunoyoume/youme_ebook/releases)，打开 一键刷机.bat，按屏幕提示进行刷机。
 5. 提示OK后拔掉数据线，长按电源键开机。
 其他操作请参阅内置的使用说明.txt。
 
