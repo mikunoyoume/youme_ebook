@@ -1,4 +1,5 @@
 # youme_ebook
+
 A firmware for BR23(AC695N) pinyin learning tablet.
 为BR23拼音学习机制作的固件。
 硬件平台：杰理 AC6956C (BR23) + ST7305 400x300 单色反射屏 + ST3269 电容触屏
@@ -17,7 +18,7 @@ A firmware for BR23(AC695N) pinyin learning tablet.
 
 # 初次使用
 
-1. 格式化tf卡为fat32
+1. 备份你的tf卡文件，格式化tf卡为fat32
 2. 点击上方的Code ——> Download Zip，解压并把它们放到tf卡里面，此时你tf卡目录应如下所示：
 ```markdown
   (tf卡根目录)
@@ -28,7 +29,7 @@ A firmware for BR23(AC695N) pinyin learning tablet.
   └─ PIC 
 ```
 3. 用USB数据线连接电脑，确保电脑中显示USB存储设备或者USB Composite Device，如果没有显示可以去设备管理器中寻找。
-4. 下载[最新版固件](https://github.com/mikunoyoume/youme_ebook/releases)，打开 一键刷机.bat，按屏幕提示进行刷机。
+4. 下载[最新版固件](https://github.com/mikunoyoume/youme_ebook/releases)，解压后打开 一键刷机.bat，按屏幕提示进行刷机。
 5. 提示OK后拔掉数据线，长按电源键开机。
 其他操作请参阅内置的使用说明.txt。
 
@@ -55,7 +56,8 @@ Noto Sans CJK SC（思源黑体） — 遵循 SIL Open Font License 1.1
 Noto Serif CJK SC（思源宋体） — 遵循 SIL Open Font License 1.1
 LXGW WenKai Screen（霞鹜文楷屏幕阅读版） — 遵循 SIL Open Font License 1.1
 
-免费分享与使用声明
+# 免费分享与使用声明
+
 本固件完全免费分享，仅供个人爱好者学习研究与自用刷机。
 除上述开源字体遵循各自开源协议外，本固件本体保留所有权利（All Rights Reserved），严禁任何个人、商家或店铺将本固件用于商业售卖、付费代刷、捆绑硬件加价销售或倒卖。
 刷机前请确认已备份原机资料并了解长按电源键 8 秒硬件复位与安全模式救砖方式；刷机及使用过程中遇到问题欢迎提交 Issue 反馈。
